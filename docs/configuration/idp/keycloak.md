@@ -1,3 +1,7 @@
+---
+title: "Keycloak as IDP for Auditbox: Setup in 2 Steps"
+---
+
 # How to Set Up Keycloak as IDP
 
 [Keycloak](https://www.keycloak.org/) provides Open Source Identity
